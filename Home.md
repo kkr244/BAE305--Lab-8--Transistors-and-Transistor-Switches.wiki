@@ -1,9 +1,12 @@
 # Lab 8-Transistors and Transistor Switches
 # By: Kennedy Krieg, Payton Suellentrop, Courtney Conklin
 # Summary 
-
+The purpose of this lab was to learn about how transistors can be used as switches and current control devices. 
 # Materials 
-
+* 270 Ohm resistor, 1 kOhm resistor, and 2.2 Ohm resistor 
+* LED
+* transistor
+* fan 
 # Assembly Procedure
 Circuit 1 Diagram
 
