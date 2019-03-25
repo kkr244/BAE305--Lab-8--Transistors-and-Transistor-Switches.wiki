@@ -7,6 +7,7 @@ The purpose of this lab was to learn about how transistors can be used as switch
 * LED
 * transistor
 * fan 
+* Arduino
 # Assembly Procedure
 Circuit 1 Diagram
 
