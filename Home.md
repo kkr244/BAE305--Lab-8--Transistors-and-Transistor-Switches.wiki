@@ -67,3 +67,14 @@ Circuit 5 Code:
 ![](http://i350.photobucket.com/albums/q405/kkr244/lab%208%20circuit%205%20code_zpsk3vnrkg0.jpg)
 
 # Discussion 
+1. How does the current through the button compare between circuits 1 and 2?
+- The current through the button for circuits 1 and 2 were the same based on our calculations and measurements. 
+2. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? In this state, the transistor should be operating in the saturation region. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
+- The voltage drop across Q1 when the LED is on is .024 V. The measure VCE  value that was measured was less than the ideal or maximum listed in the data sheet. 
+3. What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+- The voltage drop across the transistor is .091V. This value is higher than the voltage drop in the circuit that switched the LED. 
+ 4. How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+- There is .01813678 Amps going through the motor, which is more current than the LED circuit used. The switch would not be able to support the motor directly and would require the transitor switch instead in order to provide enough current for the LED. 
+5. How does the gain and saturation voltage vary between the circuit configurations?
+- The saturation voltage was lowest for circuit one which contained a normal switch. The saturation voltage increased as each new circuit was built. For example, circuit 5 had the largest saturation voltage of 1.187 volts. This specific circuit consisted of controlling the motor current and speed through a transistor. In circuit 3, the gain for when the LED was bright was 1.70176 volts whereas for circuit 5, the gain voltage was 4.0414 volts. The trend that was seen for the saturation voltage is similar to the trend that can be seen with the gain, where as circuit 5 had the largest gain. Both of these circuits consisted of a transitor switch which allowed us to measure the gain. Based on the given information and data in the lab, the values for the saturation voltage and the gain stayed within the maxiumum and minimum values provided. 
+
