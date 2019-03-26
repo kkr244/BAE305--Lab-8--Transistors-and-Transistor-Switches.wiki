@@ -47,6 +47,7 @@ Circuit 3, Table 4: Current Control Transistor- LED; Controlling LED current thr
 ![](http://i350.photobucket.com/albums/q405/kkr244/lab%208%20circuit%203%20table_zpshrcsfbca.jpg)
 
 Circuit 3, Graph 1: 
+
 <img width="543" alt="Screen Shot 2019-03-25 at 9 08 50 PM" src="https://user-images.githubusercontent.com/46691831/54964293-4aa0d180-4f42-11e9-8411-a105c9ad4557.png">
 
 
