@@ -46,8 +46,8 @@ Circuit 3, Table 4: Current Control Transistor- LED; Controlling LED current thr
 
 ![](http://i350.photobucket.com/albums/q405/kkr244/lab%208%20circuit%203%20table_zpshrcsfbca.jpg)
 
-Circuit 3, Graph 1: Vce vs. Ib, Ic, and Gain
-
+Circuit 3, Graph 1: 
+<img width="543" alt="Screen Shot 2019-03-25 at 9 08 50 PM" src="https://user-images.githubusercontent.com/46691831/54964293-4aa0d180-4f42-11e9-8411-a105c9ad4557.png">
 
 
 Circuit 4, Table 5: Transistor Switch- Motor; turning a motor on and off through a transistor
@@ -77,4 +77,3 @@ Circuit 5 Code:
 - There is .01813678 Amps going through the motor, which is more current than the LED circuit used. The switch would not be able to support the motor directly and would require the transitor switch instead in order to provide enough current for the LED. 
 5. How does the gain and saturation voltage vary between the circuit configurations?
 - The saturation voltage was lowest for circuit one which contained a normal switch. The saturation voltage increased as each new circuit was built. For example, circuit 5 had the largest saturation voltage of 1.187 volts. This specific circuit consisted of controlling the motor current and speed through a transistor. In circuit 3, the gain for when the LED was bright was 1.70176 volts whereas for circuit 5, the gain voltage was 4.0414 volts. The trend that was seen for the saturation voltage is similar to the trend that can be seen with the gain, where as circuit 5 had the largest gain. Both of these circuits consisted of a transitor switch which allowed us to measure the gain. Based on the given information and data in the lab, the values for the saturation voltage and the gain stayed within the maxiumum and minimum values provided. 
-
