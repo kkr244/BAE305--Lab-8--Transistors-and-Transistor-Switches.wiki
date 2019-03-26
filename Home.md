@@ -51,6 +51,7 @@ Circuit 3, Graph 1:
 <img width="543" alt="Screen Shot 2019-03-25 at 9 08 50 PM" src="https://user-images.githubusercontent.com/46691831/54964293-4aa0d180-4f42-11e9-8411-a105c9ad4557.png">
 
 
+
 Circuit 4, Table 5: Transistor Switch- Motor; turning a motor on and off through a transistor
 
 ![](http://i350.photobucket.com/albums/q405/kkr244/lab%208%20circuit%204%20table_zpszzukyfiq.jpg)
@@ -59,7 +60,9 @@ Circuit 5, Table 6: Current Control Transistor- LED; controlling a motor current
 
 ![](http://i350.photobucket.com/albums/q405/kkr244/lab%208%20circuit%205%20table_zpseoeunodv.jpg)
 
-Circuit 5, Graph 2: Vce vs. Ib, Ic, and Gain
+Circuit 5, Graph 2: 
+
+<img width="557" alt="Screen Shot 2019-03-25 at 9 10 38 PM" src="https://user-images.githubusercontent.com/46691831/54964358-850a6e80-4f42-11e9-802d-d1e650b7426f.png">
 
 
 
